@@ -1,0 +1,104 @@
+/* Estructura general de mi pagina de New Page */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    background-color: #f5f0e6;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* 2. Header parte superior de mi pagina New Page */
+header {
+    background-color: #3f5f3b;
+    padding: 12px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header .logo img {
+    height: 45px;
+    width: auto;
+    display: block;
+}
+
+header .login a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    background-color: #7a9e55;
+    padding: 8px 18px;
+    border-radius: 5px;
+}
+
+header .login a:hover {
+    background-color: #5f813f;
+}
+
+/* 3. Main de mi pagina de New Page */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    flex: 1;
+}
+
+/* 4. Secciones y apartados de Noticias */
+section {
+    display: flex;
+}
+
+.noticia {
+    background-color: #fffaf0;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.noticia img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 12px;
+}
+
+.noticia h2 {
+    font-size: 1.1rem;
+    color: #3f5f3b;
+    margin-bottom: 6px;
+    text-transform: capitalize;
+}
+
+.noticia p {
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.4;
+}
+
+/* 5. Footer pie de mi pagina de New Page */
+footer {
+    background-color: #3f5f3b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.85rem;
+    margin-top: auto;
+}
